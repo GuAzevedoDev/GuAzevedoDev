@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner.gif" width="100%" alt="Gustavo Azevedo, Desenvolvedor Full-stack e Mobile">
+  <img src="banner.gif" width="100%" alt="Levi Ackerman, arte de spiertje51">
 </div>
 
 ### Olá, eu sou o Gustavo
