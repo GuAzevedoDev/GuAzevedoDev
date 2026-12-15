@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="Banner.png" width="100%" alt="GuAzevedo · Full-stack e mobile">
+  <img src="banner.gif" width="100%" alt="Gustavo Azevedo, Desenvolvedor Full-stack e Mobile">
 </div>
 
 ### Olá, eu sou o Gustavo
@@ -59,3 +59,5 @@ Desenvolvedor full-stack em Belo Horizonte, com foco em **back-end com Python** 
     <img alt="Animação da cobrinha sobre o gráfico de contribuições" src="https://raw.githubusercontent.com/GuAzevedoDev/GuAzevedoDev/output/github-contribution-grid-snake.svg">
   </picture>
 </details>
+
+<sub>Arte do Levi por DrDrawing (DeviantArt). Personagem de Attack on Titan, criado por Hajime Isayama, Kodansha.</sub>
