@@ -8,7 +8,7 @@ Desenvolvedor full-stack em Belo Horizonte, com foco em **back-end com Python** 
 
 - Estagiário de desenvolvimento na **Transuple**, automatizando planilhas e relatórios com Python
 - Mantenho o **AgendaPY** em produção para um salão de beleza real
-- Colaboro no **BOOSTio**, plataforma para planejar e montar computadores
+- Desenvolvi o back-end e a infraestrutura do **BOOSTio**, meu principal projeto
 - Técnico em Informática pelo Cotemig
 
 <p>
@@ -16,12 +16,21 @@ Desenvolvedor full-stack em Belo Horizonte, com foco em **back-end com Python** 
   <a href="https://www.linkedin.com/in/gustavo-azevedo-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
-### Projetos em destaque
+### Projeto principal: BOOSTio
+
+[**BOOSTio**](https://github.com/trvzera/BOOSTio) é uma plataforma para planejar, montar e comparar computadores dentro de um orçamento ([boostio.com.br](https://boostio.com.br)). É o projeto final do curso técnico no Cotemig, feito em equipe. Fui responsável pelo back-end e pela infraestrutura, de ponta a ponta:
+
+- **API em Flask** com SQLAlchemy e MySQL, organizada em controllers, services, models e repositories
+- **Integrações** com Mercado Livre, Shopee e Icecat para preços e fichas técnicas, e geração de montagens com LLM
+- **Infraestrutura** em Docker Compose: API com Gunicorn, Redis, workers para catálogo, marketplaces e imagens, Traefik e Nginx
+- **Rotinas de produção**: atualização automática de preços, backup do banco e deploy em VPS na Hostinger
+- **Testes automatizados** com pytest, cobrindo services, models e integrações
+
+### Outros projetos
 
 | Projeto | O que é | Stack |
 | --- | --- | --- |
 | [**AgendaPY**](https://github.com/GuAzevedoDev/AgendaPY) | Agendamento de um salão de beleza, em produção para um cliente real ([site](https://studiomaliazevedo.com.br)) | Flask · PostgreSQL · Docker · Traefik |
-| [**BOOSTio**](https://github.com/trvzera/BOOSTio) | Plataforma para planejar e montar PCs, com autenticação JWT e testes automatizados ([site](https://boostio.com.br)) | Flask · SQLAlchemy · MySQL · pytest |
 | [**GmailOrganizer**](https://github.com/GuAzevedoDev/GmailOrganizer) | Classifica e-mails por palavras-chave e aplica labels pela API do Gmail | Python · Gmail API |
 | [**DriveEvidenceSync**](https://github.com/GuAzevedoDev/DriveEvidenceSync) | Liga documentos do Google Drive a uma planilha Excel usando Regex | Python · Drive API · Excel |
 | [**CineLista**](https://github.com/GuAzevedoDev/CineLista-Android) | App Android de filmes favoritos com navegação e sessão local | Kotlin · Jetpack Compose |
