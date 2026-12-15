@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="capa-levi-azul-anim.gif" width="100%" alt="Levi Ackerman, arte de spiertje51">
+  <img src="capa-levi-azul-suave.gif" width="100%" alt="Levi Ackerman, arte de spiertje51">
 </div>
 
 <h2 align="center">Gustavo Azevedo</h2>
