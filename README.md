@@ -2,14 +2,14 @@
   <img src="Banner.png" width="100%" alt="GuAzevedo · Full-stack e mobile">
 </div>
 
-### Olá, eu sou o Gustavo 👋
+### Olá, eu sou o Gustavo
 
 Desenvolvedor full-stack em Belo Horizonte, com foco em **back-end com Python** e **apps mobile com Flutter**. Gosto de tirar sistemas do papel e colocar em produção: código, banco de dados, Docker e deploy em VPS.
 
-- 💼 Estagiário de desenvolvimento na **Transuple**, automatizando planilhas e relatórios com Python
-- 🚀 Mantenho o **AgendaPY** em produção para um salão de beleza real
-- 🛠️ Colaboro no **BOOSTio**, plataforma para planejar e montar computadores
-- 🎓 Técnico em Informática pelo Cotemig
+- Estagiário de desenvolvimento na **Transuple**, automatizando planilhas e relatórios com Python
+- Mantenho o **AgendaPY** em produção para um salão de beleza real
+- Colaboro no **BOOSTio**, plataforma para planejar e montar computadores
+- Técnico em Informática pelo Cotemig
 
 <p>
   <a href="https://gustavoazevedodev.vercel.app/"><img src="https://img.shields.io/badge/Portfólio-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"></a>
