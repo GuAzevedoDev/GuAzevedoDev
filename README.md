@@ -60,4 +60,4 @@ Desenvolvedor full-stack em Belo Horizonte, com foco em **back-end com Python** 
   </picture>
 </details>
 
-<sub>Arte do Levi por DrDrawing (DeviantArt). Personagem de Attack on Titan, criado por Hajime Isayama, Kodansha.</sub>
+<sub>Arte do Levi por <a href="https://www.deviantart.com/spiertje51/art/Levi-Ackerman-Wallpaper-895760872">spiertje51</a> (DeviantArt). Personagem de Attack on Titan, criado por Hajime Isayama, Kodansha.</sub>
