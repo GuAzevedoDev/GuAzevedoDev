@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner.gif" width="100%" alt="Levi Ackerman, arte de spiertje51">
+  <img src="capa-levi.gif" width="100%" alt="Levi Ackerman, arte de spiertje51">
 </div>
 
 ### Olá, eu sou o Gustavo
