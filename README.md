@@ -29,7 +29,7 @@ Gosto de tirar sistemas do papel e colocar em produção: código, banco de dado
 
 ### Projeto principal: BOOSTio
 
-[**BOOSTio**](https://github.com/trvzera/BOOSTio) é uma plataforma para planejar, montar e comparar computadores dentro de um orçamento ([boostio.com.br](https://boostio.com.br)). É o projeto final do curso técnico no Cotemig, feito em equipe. Fui responsável pelo back-end e pela infraestrutura, de ponta a ponta:
+[**BOOSTio**](https://github.com/trvzera/BOOSTio) é uma plataforma para planejar, montar e comparar computadores dentro de um orçamento ([boostio.com.br](https://boostio.com.br)). É o projeto final do curso técnico no Cotemig, feito em equipe, e ficou em **1º lugar em projeto de software no Cotemig**. Fui responsável pelo back-end e pela infraestrutura, de ponta a ponta:
 
 - **API em Flask** com SQLAlchemy e MySQL, organizada em controllers, services, models e repositories
 - **Integrações** com Mercado Livre, Shopee e Icecat para preços e fichas técnicas, e geração de montagens com LLM
