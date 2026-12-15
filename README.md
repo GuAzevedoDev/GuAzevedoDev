@@ -1,89 +1,52 @@
 <div align="center">
-  <img src="Banner.png" width="100%" alt="Banner">
+  <img src="Banner.png" width="100%" alt="GuAzevedo · Full-stack e mobile">
 </div>
 
-<br>
+### Olá, eu sou o Gustavo 👋
 
-<div align="center">
-  <h2>Sobre Mim</h2>
-</div>
+Desenvolvedor full-stack em Belo Horizonte, com foco em **back-end com Python** e **apps mobile com Flutter**. Gosto de tirar sistemas do papel e colocar em produção: código, banco de dados, Docker e deploy em VPS.
 
-<table>
-<tr>
-  
-<td width="25%" align="center" valign="top">
-  <img src="./ranger.gif" heigth="220" alt="Blue Ranger">
-</td>
+- 💼 Estagiário de desenvolvimento na **Transuple**, automatizando planilhas e relatórios com Python
+- 🚀 Mantenho o **AgendaPY** em produção para um salão de beleza real
+- 🛠️ Colaboro no **BOOSTio**, plataforma para planejar e montar computadores
+- 🎓 Técnico em Informática pelo Cotemig
 
-<td width="75%" valign="top">
-
-<h3>Olá — Eu sou o Gustavo Azevedo</h3>
-<h4>Full-Stack Developer</h4>
-
-Técnico em Informática pelo Cotemig
-
-Desenvolvo aplicações web e mobile, com foco principal em Python, Flask e infraestrutura em produção (Docker, Traefik, VPS). Também tenho experiência com JavaScript, Flutter, Kotlin e Swift, unindo um backend robusto a boas experiências de uso.
-
-Neste perfil compartilho projetos, estudos e experiências que fazem parte da minha evolução como desenvolvedor.
-
-</td>
-
-</tr>
-</table>
-
-<br>
-
-<div align="center">
-  <h2>Tecnologias</h2>
-</div>
-
-<p align="center">
-  <img height="42" src="https://cdn.simpleicons.org/python/3B82F6" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="42" src="https://cdn.simpleicons.org/flask/3B82F6" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="42" src="https://cdn.simpleicons.org/docker/3B82F6" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="42" src="https://cdn.simpleicons.org/postgresql/3B82F6" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="42" src="https://cdn.simpleicons.org/swift/3B82F6" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="42" src="https://cdn.simpleicons.org/flutter/3B82F6" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="42" src="https://cdn.simpleicons.org/kotlin/3B82F6" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="42" src="https://cdn.simpleicons.org/javascript/3B82F6" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="42" src="https://cdn.simpleicons.org/mysql/3B82F6" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="42" src="https://cdn.simpleicons.org/git/3B82F6" />
+<p>
+  <a href="https://gustavoazevedodev.vercel.app/"><img src="https://img.shields.io/badge/Portfólio-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/gustavo-azevedo-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
-<br>
+### Projetos em destaque
 
-<div align="center">
-  <h2>Projetos principais</h2>
-  <p>Alguns dos projetos que mais representam minhas habilidades.</p>
-</div>
+| Projeto | O que é | Stack |
+| --- | --- | --- |
+| [**AgendaPY**](https://github.com/GuAzevedoDev/AgendaPY) | Agendamento de um salão de beleza, em produção para um cliente real ([site](https://studiomaliazevedo.com.br)) | Flask · PostgreSQL · Docker · Traefik |
+| [**BOOSTio**](https://github.com/trvzera/BOOSTio) | Plataforma para planejar e montar PCs, com autenticação JWT e testes automatizados ([site](https://boostio.com.br)) | Flask · SQLAlchemy · MySQL · pytest |
+| [**GmailOrganizer**](https://github.com/GuAzevedoDev/GmailOrganizer) | Classifica e-mails por palavras-chave e aplica labels pela API do Gmail | Python · Gmail API |
+| [**DriveEvidenceSync**](https://github.com/GuAzevedoDev/DriveEvidenceSync) | Liga documentos do Google Drive a uma planilha Excel usando Regex | Python · Drive API · Excel |
+| [**CineLista**](https://github.com/GuAzevedoDev/CineLista-Android) | App Android de filmes favoritos com navegação e sessão local | Kotlin · Jetpack Compose |
+| [**Minha Lista de Filmes**](https://github.com/GuAzevedoDev/listaFilmesFlutter) | App Flutter com arquitetura MVVM e banco local | Flutter · Provider · SQLite |
 
-<p align="center">
-  <a href="https://github.com/GuAzevedoDev/AgendaPY">
-    <img width="400" src="https://github-stats-extended.vercel.app/api/pin/?username=GuAzevedoDev&repo=AgendaPY&theme=transparent&hide_border=true" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/GuAzevedoDev/portifolio">
-    <img width="400" src="https://github-stats-extended.vercel.app/api/pin/?username=GuAzevedoDev&repo=portifolio&theme=transparent&hide_border=true" />
-  </a>
-</p>
+### Tecnologias
 
-<p align="center">
-  Também colaboro no <a href="https://github.com/trvzera/BOOSTio">BOOSTio</a>, um app de montagem de PCs com Flask, SQLAlchemy e MySQL.
-</p>
-
-<br>
-<h2 align="center">Estatísticas</h2>
-<p align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=GuAzevedoDev&theme=github-dark-blue&hide_border=true&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6" />
+<p>
+  <img height="36" src="https://cdn.simpleicons.org/python/3B82F6" alt="Python" title="Python" />&nbsp;&nbsp;
+  <img height="36" src="https://cdn.simpleicons.org/flask/3B82F6" alt="Flask" title="Flask" />&nbsp;&nbsp;
+  <img height="36" src="https://cdn.simpleicons.org/postgresql/3B82F6" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;
+  <img height="36" src="https://cdn.simpleicons.org/mysql/3B82F6" alt="MySQL" title="MySQL" />&nbsp;&nbsp;
+  <img height="36" src="https://cdn.simpleicons.org/docker/3B82F6" alt="Docker" title="Docker" />&nbsp;&nbsp;
+  <img height="36" src="https://cdn.simpleicons.org/traefikproxy/3B82F6" alt="Traefik" title="Traefik" />&nbsp;&nbsp;
+  <img height="36" src="https://cdn.simpleicons.org/flutter/3B82F6" alt="Flutter" title="Flutter" />&nbsp;&nbsp;
+  <img height="36" src="https://cdn.simpleicons.org/kotlin/3B82F6" alt="Kotlin" title="Kotlin" />&nbsp;&nbsp;
+  <img height="36" src="https://cdn.simpleicons.org/javascript/3B82F6" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
+  <img height="36" src="https://cdn.simpleicons.org/git/3B82F6" alt="Git" title="Git" />
 </p>
 
-<p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=GuAzevedoDev&show_icons=true&hide_border=true&bg_color=00000000&title_color=3B82F6&icon_color=3B82F6&text_color=c9d1d9" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=GuAzevedoDev&layout=compact&hide_border=true&bg_color=00000000&title_color=3B82F6&text_color=c9d1d9" />
-</p>
-<picture align="center">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GuAzevedoDev/GuAzevedoDev/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GuAzevedoDev/GuAzevedoDev/output/github-contribution-grid-snake-dark.svg">
-  <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/GuAzevedoDev/GuAzevedoDev/output/github-contribution-grid-snake.svg">
-</picture>
+<details>
+  <summary>Minha atividade no GitHub</summary>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GuAzevedoDev/GuAzevedoDev/output/github-contribution-grid-snake-dark.svg">
+    <img alt="Animação da cobrinha sobre o gráfico de contribuições" src="https://raw.githubusercontent.com/GuAzevedoDev/GuAzevedoDev/output/github-contribution-grid-snake.svg">
+  </picture>
+</details>
